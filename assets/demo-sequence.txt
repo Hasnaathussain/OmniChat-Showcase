@@ -1,0 +1,11 @@
+file 'screenshots/01-login.png'
+duration 20
+file 'screenshots/02-chat.png'
+duration 35
+file 'screenshots/03-knowledge.png'
+duration 30
+file 'screenshots/04-queue.png'
+duration 25
+file 'screenshots/05-security.png'
+duration 30
+file 'screenshots/05-security.png'
